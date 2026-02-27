@@ -1,0 +1,173 @@
+/*
+Theme Name: Смачна Лавка
+Author: Anastasiia
+Version: 1.0
+*/
+
+        :root {
+            --main-color: #ff4757;
+            --bg-color: #f1f2f6;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        h1 {
+            color: #2f3542;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .category {
+            background: #dfe4ea;
+            font-size: 12px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            color: #57606f;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .product-name {
+            font-size: 1.4rem;
+            margin: 10px 0;
+            color: #2f3542;
+        }
+
+        .description {
+            color: #747d8c;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            height: 45px;
+            overflow: hidden;
+        }
+
+        .price-tag {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--main-color);
+            margin: 20px 0;
+        }
+
+        .order-btn {
+            background: var(--main-color);
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 12px;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .order-btn:hover {
+            background: #ff6b81;
+        }
+
+        .empty-state {
+            text-align: center;
+            grid-column: 1 / -1;
+            padding: 50px;
+            color: #a4b0be;
+        }
+
+        .admin-form {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 20px;
+    border: 2px dashed #e0e0e0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.admin-form h3 {
+    margin-top: 0;
+    color: #2f3542;
+    font-size: 1.4rem;
+}
+
+.admin-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #dfe4ea;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-input:focus {
+    border-color: #27ae60;
+}
+
+.form-textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #dfe4ea;
+    font-size: 1rem;
+    grid-column: span 2;
+    min-height: 80px;
+    resize: vertical;
+    outline: none;
+}
+
+.submit-btn {
+    grid-column: span 2;
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.submit-btn:hover {
+    background: #219150;
+    transform: translateY(-2px);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
